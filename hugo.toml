@@ -1,4 +1,4 @@
-baseURL = "https://example.com/"
+baseURL = "https://auxiliary-site-asdf.pages.dev"
 languageCode = "zh-CN"
 title = "asdf"
 theme = "book-review"
